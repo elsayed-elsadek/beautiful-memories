@@ -9,7 +9,7 @@ export default function NewYearCountdown() {
     return () => clearInterval(id);
   }, []);
   const s = Math.floor((left ?? 0) / 1000);
-  const units = [["يوم", Math.floor(s / 86400)], ["ساعة", Math.floor(s / 3600) % 24], ["دقيقة", Math.floor(s / 60) % 60], ["ثانية", s % 60]] as const;
+  const units = [["Days", Math.floor(s / 86400)], ["Hours", Math.floor(s / 3600) % 24], ["Minutes", Math.floor(s / 60) % 60], ["Seconds", s % 60]] as const;
   const c = love.countdown;
   return (
     <section className="text-center">
